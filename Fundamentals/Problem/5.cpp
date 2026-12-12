@@ -1,0 +1,15 @@
+//Program to Print ASCII Value of a Character
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+
+    cout << "Enter a character: ";
+    cin >> ch;
+
+    cout << "ASCII value = " << int(ch);
+
+    return 0;
+}
